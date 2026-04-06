@@ -117,6 +117,36 @@
 
             <h3>Conclusion</h3>
             <p>Sleep quality improves when your schedule and environment become predictable. Start with one habit tonight, keep it for a week, and track the difference in your energy and focus.</p>
+
+            <section class="post-engagement" data-post-id="sleep-quality" aria-label="Post likes and comments">
+              <div class="engagement-header">
+                <div>
+                  <h3>Like and Comment</h3>
+                  <p>Enjoyed this post? Drop a like and leave your comment below.</p>
+                </div>
+                <button type="button" class="like-btn" data-like-button aria-pressed="false">
+                  <i class="bi bi-hand-thumbs-up"></i>
+                  Like (<span data-like-count>0</span>)
+                </button>
+              </div>
+
+              <h4 class="comments-title">Comments</h4>
+              <p class="comments-count"><span data-comments-count>0</span> comment(s)</p>
+              <div class="comments-list" data-comments-list></div>
+
+              <form class="comment-form" data-comment-form>
+                <label>
+                  Your Name
+                  <input type="text" data-comment-name maxlength="40" required>
+                </label>
+                <label>
+                  Your Comment
+                  <textarea rows="4" data-comment-text maxlength="500" required></textarea>
+                </label>
+                <button type="submit">Post Comment</button>
+                <p class="comment-error" data-comment-error></p>
+              </form>
+            </section>
           </div>
         </div>
       </div>
